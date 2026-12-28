@@ -1,0 +1,7 @@
+﻿quality,status,row_count
+duplicate_order,paid,2
+invalid_amount,paid,1
+invalid_date,paid,1
+missing_buyer,paid,1
+valid,cancelled,1
+valid,paid,8
